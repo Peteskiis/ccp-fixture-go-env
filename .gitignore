@@ -1,2 +1,3 @@
 /ccp-fixture-go-env
 *.exe
+!.env
